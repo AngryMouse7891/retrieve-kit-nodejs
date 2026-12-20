@@ -1,0 +1,23 @@
+{
+  "name": "retrieve-kit",
+  "version": "1.0.0",
+  "description": "A downloader library with progress bar (Node.js Version)",
+  "keywords": [
+    "cli"
+  ],
+  "homepage": "https://github.com/AngryMouse7891/retrieve-kit-nodejs#readme",
+  "bugs": {
+    "url": "https://github.com/AngryMouse7891/retrieve-kit-nodejs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AngryMouse7891/retrieve-kit-nodejs.git"
+  },
+  "license": "MIT",
+  "author": "angrymouse7891",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
