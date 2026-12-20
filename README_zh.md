@@ -36,7 +36,7 @@ retrieve_kit.downloadFile('https://example.com/file.zip', './file.zip')
 
 | 包名 | 最新版本 | 描述 |
 | :-----: | :-----: | :-----: |
-| [`axios`](https://www.npmjs.com/package/axios) | ![latest](https://img.shields.io/npm/v/axios) | 渐v |
+| [`axios`](https://www.npmjs.com/package/axios) | ![latest](https://img.shields.io/npm/v/axios) | 流式下载 |
 | [`progress`](https://www.npmjs.com/package/progress) | ![latest](https://img.shields.io/npm/v/progress) | 进度条库 |
 
 ## 开源许可

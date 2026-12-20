@@ -36,7 +36,7 @@ retrieve_kit.downloadFile('https://example.com/file.zip', './file.zip')
 
 | Package Name | Latest Version | Description |
 | :-----: | :-----: | :-----: |
-| [`axios`](https://www.npmjs.com/package/axios) | ![latest](https://img.shields.io/npm/v/axios) | Asynchronous |
+| [`axios`](https://www.npmjs.com/package/axios) | ![latest](https://img.shields.io/npm/v/axios) | Streaming Downloads |
 | [`progress`](https://www.npmjs.com/package/progress) | ![latest](https://img.shields.io/npm/v/progress) | Progress bar library |
 
 ## Open-Source License
