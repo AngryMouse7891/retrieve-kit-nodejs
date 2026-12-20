@@ -24,11 +24,5 @@
   "dependencies": {
     "axios": "^1.22.0",
     "progress": "^2.0.3"
-  },
-  "devDependencies": {
-    "tsup": "^9.0.0"
-  },
-  "allowScripts": {
-    "tsup@9.0.0": true
   }
 }
