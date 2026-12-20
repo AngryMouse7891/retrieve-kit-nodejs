@@ -11,7 +11,7 @@ async function downloadFile(url, dest) {
   });
   const total = Number(headers['content-length']);
 
-  const bar = new ProgressBar('[:elapsed] |:bar| :percent :etas', {
+  const bar = new ProgressBar('[:elapsed s] |:bar| :percent :etas ', {
     width: 40,
     total
   });
