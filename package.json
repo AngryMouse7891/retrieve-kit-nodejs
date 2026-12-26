@@ -1,6 +1,6 @@
 {
   "name": "retrieve-kit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A downloader library with progress bar (Node.js Version)",
   "keywords": [
     "cli"
