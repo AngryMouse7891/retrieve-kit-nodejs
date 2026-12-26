@@ -65,12 +65,7 @@ async function downloadFile(url, dest) {
   data.pipe(stream);
 
   return new Promise((resolve, reject) => {
-    stream.on('finish', () => {
-      const totalTime = (Date.now() - startTime) / 1000;
-      const finalAvgSpeed = totalTime > 0 ? formatBytes(downloaded / totalTime) + '/s' : '0 B/s';
-      console.log(`\n下载完成! 文件大小: ${formatBytes(downloaded)}, 平均速度: ${finalAvgSpeed}`);
-      resolve();
-    });
+    stream.on('finish', resolve);
     stream.on('error', reject);
   });
 }
